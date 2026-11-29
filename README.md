@@ -38,3 +38,8 @@ versionCode = Commit-Zeit von HEAD → vor dem Release-Build committen.
 - Horizontprofil statt Rechteck (z. B. Hausdach links höher als rechts).
 - Kometen (Bahnelemente aus dem Netz), Jupitermond-Ereignisse, Großer Roter Fleck.
 - Kleines Widget „Heute Nacht“.
+
+## Lizenz
+SkyNotch steht unter der **GNU Affero General Public License v3.0** (siehe `LICENSE`).
+Enthaltene Fremdkomponenten: Astronomy Engine (MIT, © Don Cross) und predict4java (GPL v2 oder neuer),
+beide mit der AGPL-3.0 vereinbar.
