@@ -1,6 +1,6 @@
-# StarAlarm
+# SkyNotch
 
-Android-App (`io.github.leostumpf.staralarm`), die meldet, wann sich das kleine Teleskop auf dem
+Android-App (`io.github.leostumpf.skynotch`), die meldet, wann sich das kleine Teleskop auf dem
 Balkon lohnt – berechnet für **deinen Standort und dein eingeschränktes Sichtfeld**.
 
 ## Was die App macht
@@ -29,7 +29,7 @@ Balkon lohnt – berechnet für **deinen Standort und dein eingeschränktes Sich
 ## Bauen
 ```
 ./gradlew testDebugUnitTest          # JVM-Tests (Planner, Sichtfeld)
-./gradlew assembleRelease            # signiert mit ~/staralarm-release-keystore.jks
+./gradlew assembleRelease            # signiert mit ~/skynotch-release-keystore.jks
 xiaomi install app/build/outputs/apk/release/app-release.apk
 ```
 versionCode = Commit-Zeit von HEAD → vor dem Release-Build committen.

@@ -1,14 +1,14 @@
-package io.github.leostumpf.staralarm.ui
+package io.github.leostumpf.skynotch.ui
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import io.github.leostumpf.staralarm.StarAlarmApp
-import io.github.leostumpf.staralarm.sky.Plan
-import io.github.leostumpf.staralarm.sky.Settings
-import io.github.leostumpf.staralarm.work.DailyWorker
-import io.github.leostumpf.staralarm.work.Notifications
-import io.github.leostumpf.staralarm.work.Scheduler
+import io.github.leostumpf.skynotch.SkyNotchApp
+import io.github.leostumpf.skynotch.sky.Plan
+import io.github.leostumpf.skynotch.sky.Settings
+import io.github.leostumpf.skynotch.work.DailyWorker
+import io.github.leostumpf.skynotch.work.Notifications
+import io.github.leostumpf.skynotch.work.Scheduler
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -28,7 +28,7 @@ data class UiState(
 )
 
 class MainViewModel(app: Application) : AndroidViewModel(app) {
-    private val repo = (app as StarAlarmApp).repo
+    private val repo = (app as SkyNotchApp).repo
     val settings: StateFlow<Settings?> = repo.settings.stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
     private val _state = MutableStateFlow(UiState())
@@ -74,7 +74,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val tonight = _state.value.plan?.nights?.firstOrNull()
             val msg = tonight?.let { Notifications.tonightMessage(it, s.copy(minScore = 0, maxCloudPct = 100)) }
-                ?: ("StarAlarm" to "Heute Nacht steht nichts im Sichtfeld.")
+                ?: ("SkyNotch" to "Heute Nacht steht nichts im Sichtfeld.")
             Notifications.show(getApplication(), 99, Notifications.CH_TONIGHT, msg.first, msg.second)
         }
     }

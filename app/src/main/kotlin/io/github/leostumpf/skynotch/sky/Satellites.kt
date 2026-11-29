@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.sky
+package io.github.leostumpf.skynotch.sky
 
 import com.github.amsacode.predict4java.GroundStationPosition
 import com.github.amsacode.predict4java.SatelliteFactory

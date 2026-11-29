@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.sky
+package io.github.leostumpf.skynotch.sky
 
 import kotlinx.serialization.Serializable
 import kotlin.math.roundToInt

@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.sky
+package io.github.leostumpf.skynotch.sky
 
 /** Fester Himmelsort (J2000), z. B. Sternhaufen, Nebel, Galaxie oder Doppelstern. */
 data class FixedObject(

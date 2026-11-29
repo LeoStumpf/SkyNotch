@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.work
+package io.github.leostumpf.skynotch.work
 
 import android.Manifest
 import android.app.NotificationChannel
@@ -11,15 +11,15 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
-import io.github.leostumpf.staralarm.MainActivity
-import io.github.leostumpf.staralarm.R
-import io.github.leostumpf.staralarm.sky.FieldOfView
-import io.github.leostumpf.staralarm.sky.Fmt
-import io.github.leostumpf.staralarm.sky.Kind
-import io.github.leostumpf.staralarm.sky.Night
-import io.github.leostumpf.staralarm.sky.Settings
-import io.github.leostumpf.staralarm.sky.Sighting
-import io.github.leostumpf.staralarm.sky.Special
+import io.github.leostumpf.skynotch.MainActivity
+import io.github.leostumpf.skynotch.R
+import io.github.leostumpf.skynotch.sky.FieldOfView
+import io.github.leostumpf.skynotch.sky.Fmt
+import io.github.leostumpf.skynotch.sky.Kind
+import io.github.leostumpf.skynotch.sky.Night
+import io.github.leostumpf.skynotch.sky.Settings
+import io.github.leostumpf.skynotch.sky.Sighting
+import io.github.leostumpf.skynotch.sky.Special
 
 object Notifications {
     const val CH_TONIGHT = "tonight"

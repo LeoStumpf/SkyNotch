@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "StarAlarm"
+rootProject.name = "SkyNotch"
 include(":app")

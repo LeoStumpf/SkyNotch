@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.ui
+package io.github.leostumpf.skynotch.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -34,12 +34,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import io.github.leostumpf.staralarm.sky.FieldOfView
-import io.github.leostumpf.staralarm.sky.Fmt
-import io.github.leostumpf.staralarm.sky.Kind
-import io.github.leostumpf.staralarm.sky.Night
-import io.github.leostumpf.staralarm.sky.Settings
-import io.github.leostumpf.staralarm.sky.Sighting
+import io.github.leostumpf.skynotch.sky.FieldOfView
+import io.github.leostumpf.skynotch.sky.Fmt
+import io.github.leostumpf.skynotch.sky.Kind
+import io.github.leostumpf.skynotch.sky.Night
+import io.github.leostumpf.skynotch.sky.Settings
+import io.github.leostumpf.skynotch.sky.Sighting
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 

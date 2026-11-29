@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.sky
+package io.github.leostumpf.skynotch.sky
 
 import io.github.cosinekitty.astronomy.Aberration
 import io.github.cosinekitty.astronomy.Body

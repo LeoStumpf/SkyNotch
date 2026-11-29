@@ -1,17 +1,17 @@
-package io.github.leostumpf.staralarm.data
+package io.github.leostumpf.skynotch.data
 
 import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
-import io.github.leostumpf.staralarm.sky.Plan
-import io.github.leostumpf.staralarm.sky.Planner
-import io.github.leostumpf.staralarm.sky.SatelliteDef
-import io.github.leostumpf.staralarm.sky.Satellites
-import io.github.leostumpf.staralarm.sky.Settings
-import io.github.leostumpf.staralarm.sky.Sighting
-import io.github.leostumpf.staralarm.sky.Weather
+import io.github.leostumpf.skynotch.sky.Plan
+import io.github.leostumpf.skynotch.sky.Planner
+import io.github.leostumpf.skynotch.sky.SatelliteDef
+import io.github.leostumpf.skynotch.sky.Satellites
+import io.github.leostumpf.skynotch.sky.Settings
+import io.github.leostumpf.skynotch.sky.Sighting
+import io.github.leostumpf.skynotch.sky.Weather
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
@@ -32,7 +32,7 @@ import java.time.ZoneId
 import java.util.Locale
 import java.util.concurrent.TimeUnit
 
-private val Context.store by preferencesDataStore("staralarm")
+private val Context.store by preferencesDataStore("skynotch")
 
 /** Einstellungen, Caches (Wetter, Bahndaten) und das Berechnen des Plans. */
 class Repository(private val ctx: Context) {

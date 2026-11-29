@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.ui
+package io.github.leostumpf.skynotch.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -18,8 +18,8 @@ import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import io.github.leostumpf.staralarm.sky.FieldOfView
-import io.github.leostumpf.staralarm.sky.Sighting
+import io.github.leostumpf.skynotch.sky.FieldOfView
+import io.github.leostumpf.skynotch.sky.Sighting
 
 val SeriesColors = listOf(
     Color(0xFFFFD166), Color(0xFF8AB4FF), Color(0xFFFF8FA3), Color(0xFF7BE0AD),

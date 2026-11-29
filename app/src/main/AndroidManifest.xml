@@ -6,11 +6,11 @@
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
     <application
-        android:name=".StarAlarmApp"
+        android:name=".SkyNotchApp"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
-        android:label="StarAlarm"
+        android:label="SkyNotch"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar">
 

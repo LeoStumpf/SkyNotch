@@ -1,9 +1,9 @@
-package io.github.leostumpf.staralarm
+package io.github.leostumpf.skynotch
 
-import io.github.leostumpf.staralarm.sky.FieldOfView
-import io.github.leostumpf.staralarm.sky.Fmt
-import io.github.leostumpf.staralarm.sky.Satellites
-import io.github.leostumpf.staralarm.sky.Settings
+import io.github.leostumpf.skynotch.sky.FieldOfView
+import io.github.leostumpf.skynotch.sky.Fmt
+import io.github.leostumpf.skynotch.sky.Satellites
+import io.github.leostumpf.skynotch.sky.Settings
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.time.LocalDate

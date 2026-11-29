@@ -1,4 +1,4 @@
-# StarAlarm – Hinweise für Claude
+# SkyNotch – Hinweise für Claude
 
 Private Android-App (Kotlin/Compose) für Leos Balkon-Teleskop. Überblick: `README.md`.
 
@@ -14,5 +14,5 @@ Private Android-App (Kotlin/Compose) für Leos Balkon-Teleskop. Überblick: `REA
 ## Bauen / Testen / Installieren
 - `./gradlew testDebugUnitTest` (`PlannerTest.dumpUpcoming` gibt die nächsten Nächte aus – zum Prüfen der Bewertung).
 - `./gradlew assembleRelease` → `xiaomi install app/build/outputs/apk/release/app-release.apk`.
-- Signatur: `~/staralarm-release-keystore.jks` + gitignorte `keystore.properties`. Nie neu erzeugen.
+- Signatur: `~/skynotch-release-keystore.jks` + gitignorte `keystore.properties`. Nie neu erzeugen.
 - versionCode = Commit-Zeit von HEAD → erst committen, dann Release bauen. Danach `./gradlew --stop`.

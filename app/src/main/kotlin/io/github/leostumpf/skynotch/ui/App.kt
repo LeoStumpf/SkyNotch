@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.ui
+package io.github.leostumpf.skynotch.ui
 
 import android.Manifest
 import android.os.Build

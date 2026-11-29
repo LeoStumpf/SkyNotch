@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.work
+package io.github.leostumpf.skynotch.work
 
 import android.content.Context
 import androidx.work.CoroutineWorker
@@ -9,9 +9,9 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import androidx.work.workDataOf
-import io.github.leostumpf.staralarm.data.Repository
-import io.github.leostumpf.staralarm.sky.Kind
-import io.github.leostumpf.staralarm.sky.Settings
+import io.github.leostumpf.skynotch.data.Repository
+import io.github.leostumpf.skynotch.sky.Kind
+import io.github.leostumpf.skynotch.sky.Settings
 import java.time.Duration
 import java.time.ZoneId
 import java.time.ZonedDateTime

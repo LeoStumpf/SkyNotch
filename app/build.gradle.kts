@@ -6,7 +6,7 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
-// Release signing from the gitignored keystore.properties (keystore: ~/staralarm-release-keystore.jks).
+// Release signing from the gitignored keystore.properties (keystore: ~/skynotch-release-keystore.jks).
 // Without it the release build stays unsigned instead of failing.
 val keystoreProperties = Properties().apply {
     val f = rootProject.file("keystore.properties")
@@ -22,11 +22,11 @@ val buildCode: Int = providers.exec { commandLine("git", "log", "-1", "--format=
     .getOrElse(1)
 
 android {
-    namespace = "io.github.leostumpf.staralarm"
+    namespace = "io.github.leostumpf.skynotch"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "io.github.leostumpf.staralarm"
+        applicationId = "io.github.leostumpf.skynotch"
         minSdk = 26
         targetSdk = 37
         versionCode = buildCode

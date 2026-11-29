@@ -1,4 +1,4 @@
-package io.github.leostumpf.staralarm.ui
+package io.github.leostumpf.skynotch.ui
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -37,8 +37,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
-import io.github.leostumpf.staralarm.sky.FieldOfView
-import io.github.leostumpf.staralarm.sky.Settings
+import io.github.leostumpf.skynotch.sky.FieldOfView
+import io.github.leostumpf.skynotch.sky.Settings
 import kotlinx.coroutines.delay
 import java.util.Locale
 import kotlin.math.roundToInt

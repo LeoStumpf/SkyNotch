@@ -1,10 +1,10 @@
-package io.github.leostumpf.staralarm
+package io.github.leostumpf.skynotch
 
-import io.github.leostumpf.staralarm.sky.FieldOfView
-import io.github.leostumpf.staralarm.sky.Fmt
-import io.github.leostumpf.staralarm.sky.Kind
-import io.github.leostumpf.staralarm.sky.Planner
-import io.github.leostumpf.staralarm.sky.Settings
+import io.github.leostumpf.skynotch.sky.FieldOfView
+import io.github.leostumpf.skynotch.sky.Fmt
+import io.github.leostumpf.skynotch.sky.Kind
+import io.github.leostumpf.skynotch.sky.Planner
+import io.github.leostumpf.skynotch.sky.Settings
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
