@@ -20,6 +20,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -30,6 +31,7 @@ import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import io.github.leostumpf.skynotch.ui.calibrate.CalibrateScreen
 
 val NightBlue = darkColorScheme(
     primary = Color(0xFF8AB4FF),
@@ -75,6 +77,7 @@ fun App(vm: MainViewModel = viewModel()) {
     val state by vm.state.collectAsStateWithLifecycle()
     val scheme: ColorScheme = if (settings?.nightMode == true) NightRed else NightBlue
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    var calibrating by rememberSaveable { mutableStateOf(false) }
 
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {}
     LaunchedEffect(Unit) {
@@ -82,6 +85,15 @@ fun App(vm: MainViewModel = viewModel()) {
     }
 
     MaterialTheme(colorScheme = scheme) {
+        val cur = settings
+        if (calibrating && cur != null) {
+            CalibrateScreen(
+                cur,
+                onApply = { fov -> vm.update { it.copy(fov = fov) }; calibrating = false },
+                onCancel = { calibrating = false },
+            )
+            return@MaterialTheme
+        }
         Scaffold(
             containerColor = scheme.background,
             bottomBar = {
@@ -99,7 +111,7 @@ fun App(vm: MainViewModel = viewModel()) {
                 } else when (tab) {
                     0 -> TonightScreen(state, s, vm::selectNight, vm::refresh)
                     1 -> OutlookScreen(state, s) { vm.selectNight(it); tab = 0 }
-                    else -> SettingsScreen(s, state, vm)
+                    else -> SettingsScreen(s, state, vm) { calibrating = true }
                 }
             }
         }

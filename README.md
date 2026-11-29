@@ -6,6 +6,10 @@ Balkon lohnt – berechnet für **deinen Standort und dein eingeschränktes Sich
 ## Was die App macht
 - **Sichtfeld** einstellbar: Azimut von/bis (auch über Nord), Mindesthöhe (Geländer, Häuser) und
   Maximalhöhe (Balkondecke). Standard: Neu-Ulm, Blick nach Süden, 95°–265° (170° breit), 12°–60° hoch.
+- **Sichtfeld vermessen** (Einstellungen → „Mit der Kamera vermessen“): Kamerabild mit Fadenkreuz,
+  Linie auf linke/rechte Wandkante, Balkondecke und (optional) Geländer legen und „Messen“ tippen.
+  Richtung kommt vom Rotationsvektor-Sensor (Kompass + Gyro), korrigiert um die Missweisung.
+  Man darf herumgehen und mehrfach messen – pro Kante zählt der äußerste Wert.
 - **Heute**: Dämmerung, Mondphase, Bewölkung, Panorama „Blick vom Balkon“ mit den Bahnen der Objekte
   und eine Liste mit Zeitfenster, bester Zeit, Richtung, Höhe und Punktzahl (0–100).
 - **Vorschau**: 30 Nächte im Überblick + besondere Ereignisse der nächsten 12 Monate

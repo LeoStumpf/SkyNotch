@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
@@ -44,7 +45,7 @@ import java.util.Locale
 import kotlin.math.roundToInt
 
 @Composable
-fun SettingsScreen(s: Settings, state: UiState, vm: MainViewModel) {
+fun SettingsScreen(s: Settings, state: UiState, vm: MainViewModel, onCalibrate: () -> Unit) {
     val ctx = LocalContext.current
     var locMsg by remember { mutableStateOf<String?>(null) }
     val locPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
@@ -69,6 +70,8 @@ fun SettingsScreen(s: Settings, state: UiState, vm: MainViewModel) {
 
         Section("Sichtfeld vom Balkon") {
             SkyChart(s.fov, emptyList(), red = s.nightMode)
+            Button(onClick = onCalibrate) { Text("Mit der Kamera vermessen") }
+            Hint("Auf dem Balkon: Kamera auf die Wandkanten und die Decke richten, das Handy misst die Winkel mit Kompass und Lagesensor.")
             Hint("Azimut: 0° = Nord, 90° = Ost, 180° = Süd, 270° = West. Der Bereich läuft im Uhrzeigersinn von „von“ nach „bis“.")
             SliderSetting("Azimut von", s.fov.azFrom, 0f..360f, 72, { "${it.roundToInt()}° (${FieldOfView.compass(it)})" }) { v ->
                 vm.update { it.copy(fov = it.fov.copy(azFrom = v)) }

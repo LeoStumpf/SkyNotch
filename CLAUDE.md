@@ -8,6 +8,8 @@ Private Android-App (Kotlin/Compose) für Leos Balkon-Teleskop. Überblick: `REA
 - `data/Repository` – DataStore-Einstellungen, Caches für Wetter/TLE, Plan berechnen.
 - `work/` – `DailyWorker` (tägliche Meldung, plant sich selbst neu), `WatchdogWorker` (alle 12 h),
   `SatAlertWorker`, `Notifications`.
+- `sky/Pointing` – Blickrichtung aus Rotationsmatrix, `Calibration` (Extremwerte → `FieldOfView`), JVM-getestet.
+- `ui/calibrate/` – Kalibriermodus: `OrientationTracker` (TYPE_ROTATION_VECTOR + Missweisung), `CalibrateScreen` (CameraX).
 - `ui/` – Compose: `TonightScreen`, `OutlookScreen`, `SettingsScreen`, `SkyChart` (Panorama).
 - `io/github/cosinekitty/astronomy/astronomy.kt` ist vendored (MIT) – nicht anfassen, nur ggf. ersetzen.
 
